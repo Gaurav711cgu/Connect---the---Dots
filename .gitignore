@@ -1,0 +1,10 @@
+.env
+node_modules/
+npm-debug.log*
+frontend/dist/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+data/

@@ -1,0 +1,47 @@
+:root {
+  --bg: #0a0c0f;
+  --surface: #111418;
+  --surface-2: #181c22;
+  --border: #232830;
+  --border-active: #3a4252;
+  --text: #d4dae6;
+  --text-dim: #5a6478;
+  --text-mid: #8892a4;
+  --accent: #00e5a0;
+  --accent-dim: #00b37d22;
+  --accent-border: #00e5a044;
+  --warn: #f4a522;
+  --error: #f45252;
+  --success: #00e5a0;
+  --mono: "IBM Plex Mono", monospace;
+  --sans: "IBM Plex Sans", sans-serif;
+  --radius: 4px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 14px; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); text-decoration: none; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+/* ─── Utility ─────────────────────────────────────────────────── */
+.mono { font-family: var(--mono); }
+.tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
